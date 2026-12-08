@@ -1,0 +1,217 @@
+{
+  "comparison_years": [
+    2024,
+    2025
+  ],
+  "domestic_geographies": 51,
+  "annual_us": [
+    {
+      "year": 2021,
+      "units_1": 1115360,
+      "units_2": 31760,
+      "units_3_4": 21093,
+      "units_5_plus": 568769,
+      "total_units": 1736982,
+      "share_5_plus_pct": 32.74466862638761
+    },
+    {
+      "year": 2022,
+      "units_1": 973851,
+      "units_2": 31920,
+      "units_3_4": 23295,
+      "units_5_plus": 651302,
+      "total_units": 1680368,
+      "share_5_plus_pct": 38.75948601734858
+    },
+    {
+      "year": 2023,
+      "units_1": 919973,
+      "units_2": 34224,
+      "units_3_4": 20492,
+      "units_5_plus": 536413,
+      "total_units": 1511102,
+      "share_5_plus_pct": 35.4981331505087
+    },
+    {
+      "year": 2024,
+      "units_1": 981911,
+      "units_2": 34568,
+      "units_3_4": 19900,
+      "units_5_plus": 441621,
+      "total_units": 1478000,
+      "share_5_plus_pct": 29.879634641407307
+    },
+    {
+      "year": 2025,
+      "units_1": 911903,
+      "units_2": 36748,
+      "units_3_4": 18993,
+      "units_5_plus": 463972,
+      "total_units": 1431616,
+      "share_5_plus_pct": 32.40897000312933
+    }
+  ],
+  "national_yoy_units": -46384,
+  "national_yoy_pct": -3.1382949932341,
+  "domestic_contribution_residual_units": 0,
+  "structure_changes": [
+    {
+      "structure": "1 unit",
+      "prior_units": 981911,
+      "current_units": 911903,
+      "yoy_units": -70008
+    },
+    {
+      "structure": "2 units",
+      "prior_units": 34568,
+      "current_units": 36748,
+      "yoy_units": 2180
+    },
+    {
+      "structure": "3–4 units",
+      "prior_units": 19900,
+      "current_units": 18993,
+      "yoy_units": -907
+    },
+    {
+      "structure": "5+ units",
+      "prior_units": 441621,
+      "current_units": 463972,
+      "yoy_units": 22351
+    }
+  ],
+  "largest_declines": [
+    {
+      "year": 2025,
+      "fips": "48",
+      "geography": "Texas",
+      "prior_units": 225756,
+      "current_units": 210217,
+      "yoy_units": -15539,
+      "yoy_pct": -6.883095022945127,
+      "yoy_units_1": -17542,
+      "yoy_units_2": 802,
+      "yoy_units_3_4": -194,
+      "yoy_units_5_plus": 1395
+    },
+    {
+      "year": 2025,
+      "fips": "37",
+      "geography": "North Carolina",
+      "prior_units": 95163,
+      "current_units": 86167,
+      "yoy_units": -8996,
+      "yoy_pct": -9.453253890692812,
+      "yoy_units_1": -4744,
+      "yoy_units_2": 276,
+      "yoy_units_3_4": 45,
+      "yoy_units_5_plus": -4573
+    },
+    {
+      "year": 2025,
+      "fips": "04",
+      "geography": "Arizona",
+      "prior_units": 59616,
+      "current_units": 51532,
+      "yoy_units": -8084,
+      "yoy_pct": -13.560118089103597,
+      "yoy_units_1": -8573,
+      "yoy_units_2": -676,
+      "yoy_units_3_4": -8,
+      "yoy_units_5_plus": 1173
+    },
+    {
+      "year": 2025,
+      "fips": "36",
+      "geography": "New York",
+      "prior_units": 46549,
+      "current_units": 38667,
+      "yoy_units": -7882,
+      "yoy_pct": -16.932694579905046,
+      "yoy_units_1": 1046,
+      "yoy_units_2": -134,
+      "yoy_units_3_4": 0,
+      "yoy_units_5_plus": -8794
+    },
+    {
+      "year": 2025,
+      "fips": "34",
+      "geography": "New Jersey",
+      "prior_units": 34932,
+      "current_units": 27661,
+      "yoy_units": -7271,
+      "yoy_pct": -20.81472575289133,
+      "yoy_units_1": -1987,
+      "yoy_units_2": -322,
+      "yoy_units_3_4": -168,
+      "yoy_units_5_plus": -4794
+    }
+  ],
+  "largest_increases": [
+    {
+      "year": 2025,
+      "fips": "12",
+      "geography": "Florida",
+      "prior_units": 173326,
+      "current_units": 178297,
+      "yoy_units": 4971,
+      "yoy_pct": 2.868005954098058,
+      "yoy_units_1": -12186,
+      "yoy_units_2": 622,
+      "yoy_units_3_4": 476,
+      "yoy_units_5_plus": 16059
+    },
+    {
+      "year": 2025,
+      "fips": "49",
+      "geography": "Utah",
+      "prior_units": 23902,
+      "current_units": 26775,
+      "yoy_units": 2873,
+      "yoy_pct": 12.019914651493599,
+      "yoy_units_1": -900,
+      "yoy_units_2": 18,
+      "yoy_units_3_4": 57,
+      "yoy_units_5_plus": 3698
+    },
+    {
+      "year": 2025,
+      "fips": "18",
+      "geography": "Indiana",
+      "prior_units": 26633,
+      "current_units": 29076,
+      "yoy_units": 2443,
+      "yoy_pct": 9.172830698757181,
+      "yoy_units_1": -205,
+      "yoy_units_2": -10,
+      "yoy_units_3_4": -46,
+      "yoy_units_5_plus": 2704
+    },
+    {
+      "year": 2025,
+      "fips": "06",
+      "geography": "California",
+      "prior_units": 101545,
+      "current_units": 103856,
+      "yoy_units": 2311,
+      "yoy_pct": 2.275838298291398,
+      "yoy_units_1": -3404,
+      "yoy_units_2": 264,
+      "yoy_units_3_4": 52,
+      "yoy_units_5_plus": 5399
+    },
+    {
+      "year": 2025,
+      "fips": "39",
+      "geography": "Ohio",
+      "prior_units": 31411,
+      "current_units": 33640,
+      "yoy_units": 2229,
+      "yoy_pct": 7.096240170640859,
+      "yoy_units_1": -464,
+      "yoy_units_2": 120,
+      "yoy_units_3_4": 31,
+      "yoy_units_5_plus": 2542
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "series": "U.S. Census Bureau Building Permits Survey — final annual State ASCII estimates",
+  "vintage": "2025 final annual release, May 14, 2026; each year uses its own final annual file",
+  "annual_files": {
+    "2021": {"url": "https://www2.census.gov/econ/bps/State/st2021a.txt", "bytes": 10616, "sha256": "82fea768a93c91a702c91727d8dea64d2573f835dc9858b11d0e63a4092c524b"},
+    "2022": {"url": "https://www2.census.gov/econ/bps/State/st2022a.txt", "bytes": 10731, "sha256": "c973dde1f227de2c825ac0ce20b604979291080c7a1f70e9c953bf5a13980790"},
+    "2023": {"url": "https://www2.census.gov/econ/bps/State/st2023a.txt", "bytes": 10676, "sha256": "c3915919cc2b58ccb2be6c9e6000f064236aeaa9d032f9352d60c0f484b4a583"},
+    "2024": {"url": "https://www2.census.gov/econ/bps/State/st2024a.txt", "bytes": 10681, "sha256": "8dd34fb3bc362a0d6c1e6832161432dd833aff9be49ebebc128335635c59e7d0"},
+    "2025": {"url": "https://www2.census.gov/econ/bps/State/st2025a.txt", "bytes": 10744, "sha256": "eab29258ada8389b9f469c566eb6eb074cf128aa94c471e89f818a20a4d83afb"}
+  },
+  "snapshot_sha256": "61bd59b89577d5eb42c0b91647a1bc773e87d4be16d8feebfc7365a52b3e968c"
+}
